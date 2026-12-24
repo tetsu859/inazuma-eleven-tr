@@ -2,7 +2,7 @@
 
 Nintendo DS oyunu **Inazuma Eleven** (Japonya) için ticari olmayan, tam Türkçe hayran çevirisi. Doğrudan Japoncadan çevrildi.
 
-**Sürüm:** v1.0, 23.12.2026
+**Sürüm:** v1.0.1, 24.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
@@ -22,7 +22,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa baskısı ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `4d9f260d1cb54f65dde52e34bdef89a00472d777`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `38dfe9d04cdda115770ae6849afb481cba0cf2bf`
 
 ## İndirme
 
@@ -45,7 +45,7 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Inazuma Eleven (Japan).nds" "Inazuma Eleven TR v1.0.xdelta" "Inazuma Eleven (TR).nds"
+xdelta3 -d -s "Inazuma Eleven (Japan).nds" "Inazuma Eleven TR v1.0.1.xdelta" "Inazuma Eleven (TR).nds"
 ```
 
 ## Neler çevrildi
@@ -81,9 +81,9 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Test
 
-Bütün konuşmalar oyunun kendi kutusunda tek tek açıldı; donma ya da bozuk yazı çıkmadı. Oyunda ayrıca açılış, kayıt ve ad girme, menüler, oyuncu albümü, dükkân, öğretici sayfaları, düello ödülü, seviye atlama, bir maçın iki yarısı ve sonuç ekranı görüldü.
+Bütün konuşmalar oyunun kendi kutusunda tek tek açıldı; donma ya da bozuk yazı çıkmadı. Oyunda ayrıca açılış, kayıt ve ad girme, menüler, oyuncu albümü, dükkân, öğretici sayfaları, düello ödülü, seviye atlama, 11'e 11 maçın iki yarısı, galibiyet ve ödül ekranı, uzatmalar ve penaltılar görüldü.
 
-Hikâye baştan sona oynanmadı. Oyun içinde henüz görülmeyenler: 11'e 11 maçta galibiyet ekranı, ödülde eşya satırı, ikinci konsol isteyen ekranlar (takas, bağlantı lobisinin sonrası) ve indirme sunucusu isteyen sayfalar. Gerçek konsolda denenmedi. Bu sahnelerden gelen bildirimler özellikle değerli.
+Hikâye baştan sona oynanmadı. Oyun içinde henüz görülmeyenler: ikinci konsol isteyen ekranlar (takas, bağlantı lobisinin sonrası) ve indirme sunucusu isteyen sayfalar. Gerçek konsolda denenmedi. Bu sahnelerden gelen bildirimler özellikle değerli.
 
 ## Kayıt dosyası
 
@@ -101,6 +101,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v1.0.1** (24.12.2026): okunmayan iki etiket yeniden çizildi
 - **v1.0** (23.12.2026): ilk sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.

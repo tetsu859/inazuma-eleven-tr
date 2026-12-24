@@ -1,5 +1,20 @@
 # Inazuma Eleven Türkçe Yama: sürüm notları
 
+## v1.0.1 (24.12.2026)
+
+- Maç sonu ödül ekranında seviye atlama etiketi okunmuyordu, yeniden çizildi.
+- İki ve üç kişilik hareketlerin yanındaki küçük rozet okunmuyordu, yeniden çizildi.
+
+**Gereken ROM:** Inazuma Eleven (Japan), SHA-1 `e74f1ccb2e948dea1f094a89df6247ce4fd631da`. Yama temiz (orijinal) ROM'a uygulanır, v1.0 yamalı ROM'a değil.
+
+**Yamalı ROM:** SHA-1 `38dfe9d04cdda115770ae6849afb481cba0cf2bf`
+
+**Yama dosyası:** `patch/Inazuma Eleven TR v1.0.1.xdelta`
+
+**Tarayıcıda yamala:** https://tetsu859.com/inazuma-eleven/
+
+Hikâye baştan sona oynanmadı, gerçek konsolda denenmedi; hata bildirimleri bu yüzden özellikle değerli.
+
 ## v1.0 (23.12.2026)
 
 - İlk sürüm: bütün konuşmalar, menüler, maç yazıları, oyuncu, eşya ve hareket adları, blog yazıları Türkçe.
